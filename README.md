@@ -13,7 +13,7 @@ This is the official Authorize.Net payment gateway for [MyBill](https://mybill.c
 
 ## Supported currencies
 
-USD, CAD, GBP, EUR, AUD and NZD
+USD
 
 ## Installing
 
@@ -38,12 +38,12 @@ USD, CAD, GBP, EUR, AUD and NZD
 
 ## Requirements
 
-- MyBill 1.0.50 or newer
+- MyBill 1.0.61 or newer
 - A licensed MyBill installation
 
 ## Version
 
-Current release: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-authorizenet/releases) page.
+Current release: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-authorizenet/releases) page.
 
 ## Support
 
